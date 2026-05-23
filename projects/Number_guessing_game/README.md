@@ -1,14 +1,19 @@
 # Number Guessing Game
 
-This game allows you to check your luck and intuition :)
-You should find the number computer guessed
+A simple command-line game built in Python where the computer picks a 
+random number between 1 and 100 and the user has to guess it.
 
-### Usage
-Just run "python main.py" in cmd command line after setting the project directory
+## How to run
 
-### Here you can see sample
-![Image](./image.png)
+```bash
+python3 number_guessing_game.py
+```
 
-## *Author Name*
+## What it covers
+- Python random module
+- While loops
+- User input handling
+- f-strings
 
-[Javokhir](https://github.com/leader2one/)
+## Author
+Abbas Qadir
